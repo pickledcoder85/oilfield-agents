@@ -1,0 +1,39 @@
+{
+  "name": "fetch_data",
+  "description": "Make HTTP requests to fetch data from APIs and web services.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "description": "The URL endpoint to make the request to"
+      },
+      "method": {
+        "type": "string",
+        "default": "GET",
+        "description": "HTTP method to use (GET, POST, PUT, DELETE, etc.)"
+      },
+      "headers": {
+        "type": "object",
+        "default": null,
+        "description": "Optional dictionary of HTTP headers"
+      },
+      "params": {
+        "type": "object",
+        "default": null,
+        "description": "Optional query parameters"
+      },
+      "data": {
+        "type": "object",
+        "default": null,
+        "description": "Optional request body data"
+      },
+      "timeout": {
+        "type": "integer",
+        "default": 30,
+        "description": "Request timeout in seconds"
+      }
+    },
+    "required": ["url"]
+  }
+}
